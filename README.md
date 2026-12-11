@@ -1,1 +1,5 @@
-# sto3d
+# QTime — Renault Master 3D
+
+- `index.html` + `app.js` — exploded "СТО" viewer (uses `models/master_razlet.glb`).
+- `spin.html` + `spin.js` — auto-rotating embed for QTime Control (`spin.html` → `models/master_light.glb`, `spin.html?m=ultra` → `models/master_ultralight.glb`). Do not rename `spin.html`: QTime Control links to it.
+- `models/` — all 3D models.
