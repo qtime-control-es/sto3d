@@ -8,8 +8,5 @@ h2{text-align:center;font-size:30px;margin:10px 0 4px}.plate{margin:8px auto;wid
 .bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px}.bar button{border:1px solid rgba(255,255,255,.2);background:#1d2742;color:#fff;border-radius:12px;padding:10px 14px;font-size:15px}
 p{text-align:center;color:#aab;font-size:14px;margin:6px 16px}</style></head><body>
 <div class="card"><div class="stage"><iframe id="f" src="spin.html" scrolling="no" tabindex="-1"></iframe></div><h2>Renault Master</h2><div class="plate">0000 XXX</div><div class="price">90,00 € <span style="color:#fff;font-size:18px;font-weight:400">/ сутки</span></div></div>
-<p>Цвет подсветки (проба):</p>
-<div class="bar"><button data-g="green">Зелёная</button><button data-g="blue">Синяя</button><button data-g="orange">Оранжевая</button><button data-g="red">Красная</button><button data-g="grey">Серая</button><button data-g="off">Выкл</button></div>
 <p>Машина крутится сама и не реагирует на пальцы. Страница прокручивается как обычно.</p>
-<script>document.querySelectorAll('button').forEach(b=>b.onclick=()=>document.getElementById('f').contentWindow.postMessage({glow:b.dataset.g},'*'))</script>
 </body></html>
