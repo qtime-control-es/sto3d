@@ -2,4 +2,5 @@
 
 - `index.html` + `app.js` — exploded "СТО" viewer (uses `models/master_razlet.glb`).
 - `spin.html` + `spin.js` — auto-rotating embed for QTime Control (`spin.html` → `models/master_light.glb`, `spin.html?m=ultra` → `models/master_ultralight.glb`). Do not rename `spin.html`: QTime Control links to it.
+- `spin.html?car=trafic` (+`&m=ultra`) → `models/trafic_grey_light.glb` / `trafic_grey_ultralight.glb`; `test_trafic.html` — preview.
 - `models/` — all 3D models.

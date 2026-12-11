@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Тест: Trafic 3D</title><style>
+body{margin:0;background:#2b2433 linear-gradient(#3a2a3c,#1d2235);font-family:-apple-system,system-ui,sans-serif;color:#fff;min-height:100vh}
+.card{margin:22px 16px;border-radius:26px;background:linear-gradient(rgba(27,34,54,.92),rgba(16,23,42,.95));border:1px solid rgba(255,255,255,.12);padding:18px 14px 26px}
+.pic{position:relative;width:100%;max-width:560px;aspect-ratio:2/1;margin:0 auto}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1;transition:opacity .9s ease}
+.pic iframe{position:absolute;top:0;left:-8%;width:116%;height:100%;border:0;background:transparent;pointer-events:none;z-index:2}
+.pic.ready img{opacity:0}h2{text-align:center;font-size:28px;margin:10px 0 4px}
+p{text-align:center;color:#aab;font-size:14px;margin:6px 16px}button{display:block;margin:12px auto;border:1px solid rgba(255,255,255,.2);background:#1d2742;color:#fff;border-radius:12px;padding:10px 16px;font-size:15px}</style></head><body>
+<div class="card"><div class="pic" id="pic"><img src="https://qtime-control.wr7bd9kv8h.chatgpt.site/overview-assets/fleet-trafic-grey-hero-ced4d5b20ce3.webp" alt="Renault Trafic"><iframe id="f" src="spin.html?car=trafic" scrolling="no" tabindex="-1"></iframe></div><h2>Renault Trafic</h2></div>
+<button onclick="restart()">Показать переход ещё раз</button>
+<p>Сначала фото, затем 3D проявляется под тем же углом и начинает крутиться.</p>
+<script>const pic=document.getElementById('pic');addEventListener('message',e=>{if(e.data==='sto3d-ready')pic.classList.add('ready')});
+function restart(){pic.classList.remove('ready');document.getElementById('f').src='spin.html?car=trafic&r='+Date.now()}</script></body></html>
